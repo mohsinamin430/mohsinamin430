@@ -14,9 +14,9 @@ I'm particularly interested in **cloud engineering, platform engineering, securi
 | --- | --- |
 | **Cloud & networking** | AWS (ECS Fargate, EKS, EC2, ECR, VPC, IAM, S3, ALB, Route 53, ACM) |
 | **Infrastructure as Code** | Terraform, reusable modules, remote state, workspaces |
-| **Containers & orchestration** | Docker, Docker Compose, Kubernetes, Helm |
-| **CI/CD & automation** | GitHub Actions, Git, OIDC, Bash, Linux |
-| **Security** | IAM, security groups, Checkov, Trivy, TFLint |
+| **Containers & orchestration** | Docker, Kubernetes, Helm |
+| **CI/CD & automation** | GitHub Actions, Git, Bash, Linux |
+| **Security** | IAM, Checkov, Trivy, TFLint |
 | **Observability & troubleshooting** | CloudWatch, Better Stack, logs, incident investigation |
 | **Testing & collaboration** | Postman, Bruno, Jira, Confluence, Agile Scrum |
 | **Databases & systems** | PostgreSQL, SQL Server, Windows administration |
